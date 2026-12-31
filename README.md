@@ -29,7 +29,7 @@ Interview Avatar Coach is a full-stack reference app: users configure a coaching
 
 ## Demo & screenshots
 
-**For recruiters / tech screen:** this is a **full-stack, real-time** demo — Hebrew **RTL** UI, **LiveKit** room, optional **camera** context for the coach, and a structured **report** after the session.
+**[Try the scripted demo](https://interview-avatar-demo.vercel.app)**: no sign-up or keys needed. It follows a fixed script with the browser's voice and ends with a sample report; no live AI runs in it. The full app uses a **LiveKit** room with an AI coach and writes the report from the real transcript.
 
 <p align="center">
   <img src="docs/screenshots/landing.png" width="820" alt="Landing page" />
