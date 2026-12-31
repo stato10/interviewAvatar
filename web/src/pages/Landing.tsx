@@ -1,8 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { Info } from 'lucide-react'
 import { AppShell } from '../components/AppShell'
 import { Feedback } from '../components/Feedback'
 import { VoiceWave } from '../components/VoiceWave'
+import { DEMO_BUILD, DEMO_NOTICE } from '../lib/demo'
 
 /** Real questions the coach asks — the hero is the product's most characteristic moment. */
 const QUESTIONS = [
@@ -128,6 +130,13 @@ export default function Landing() {
             </button>
             <p className="hero-note">מאמן קולי בעברית שמתרגל איתך ראיונות, פרזנטציות ושיחות קשות, ובסוף כותב לך משוב.</p>
           </div>
+
+          {DEMO_BUILD && (
+            <div className="notice hero-demo" role="note">
+              <Info />
+              <span className="notice-body">{DEMO_NOTICE}</span>
+            </div>
+          )}
         </div>
       </section>
 

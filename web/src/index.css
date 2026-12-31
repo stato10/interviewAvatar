@@ -410,6 +410,14 @@ a {
   max-width: 38ch;
 }
 
+.hero-demo.notice {
+  max-width: 72ch;
+  margin-top: 28px;
+  background: none;
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
 /* ------------------------------------------------------------------ landing: sections */
 .block {
   padding-block: 88px;
