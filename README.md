@@ -29,7 +29,15 @@ Interview Avatar Coach is a full-stack reference app: users configure a coaching
 
 ## Demo & screenshots
 
-**[Try the scripted demo](https://interview-avatar-demo.vercel.app)**: no sign-up or keys needed. It follows a fixed script with the browser's voice and ends with a sample report; no live AI runs in it. The full app uses a **LiveKit** room with an AI coach and writes the report from the real transcript.
+**[Try the partial demo](https://interview-avatar-demo.vercel.app)** (no sign-up or keys needed)
+
+> This demo works only partially. The full version needs live connections to AI services (OpenAI and LiveKit), so the public demo follows a fixed script and ends with sample feedback.
+
+| | Public demo | Full version |
+|---|---|---|
+| **Needs** | A browser | OpenAI and LiveKit keys ([Quick start](#quick-start)) |
+| **Coach** | Reads a fixed script in the browser's voice | Talks with you live and reacts to your answers |
+| **Report** | Sample feedback | Written by AI from your real transcript |
 
 <p align="center">
   <img src="docs/screenshots/landing.png" width="820" alt="Landing page" />

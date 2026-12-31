@@ -12,6 +12,10 @@ import type { CreateSessionResponse, ReportData, SessionConfig } from './types'
 export const DEMO_BUILD = import.meta.env.VITE_DEMO_MODE === 'true'
 export const DEMO_ID = 'demo'
 
+/** Shown wherever a visitor meets the demo, so nobody takes the script for live AI. */
+export const DEMO_NOTICE =
+  'הדמו עובד באופן חלקי. הגרסה המלאה דורשת חיבור פעיל לשירותי AI (OpenAI ו־LiveKit), ולכן הדמו הציבורי פועל לפי תסריט קבוע ומסתיים במשוב לדוגמה.'
+
 export function startDemo(sessionConfig: SessionConfig): void {
   const session: CreateSessionResponse = {
     roomName: DEMO_ID,

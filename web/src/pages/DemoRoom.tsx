@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { Camera, CameraOff, Info, Mic, MicOff, SkipForward } from 'lucide-react'
 import { Brand } from '../components/Logo'
 import { VoiceWave } from '../components/VoiceWave'
-import { DEMO_ID, demoScript } from '../lib/demo'
+import { DEMO_ID, DEMO_NOTICE, demoScript } from '../lib/demo'
 import { loadDevicePrefs, loadSession } from '../lib/storage'
 import { SESSION_TYPE_LABELS } from '../lib/types'
 
@@ -255,16 +255,13 @@ export default function DemoRoom() {
         <div className="room-meta">
           <span>{SESSION_TYPE_LABELS[config.sessionType]}</span>
           <span aria-label="זמן שעבר">{formatElapsed(elapsed)}</span>
-          <span className="live is-warn">הדגמה</span>
+          <span className="live is-warn">דמו חלקי</span>
         </div>
       </header>
 
       <div className="notice room-notice is-info">
         <Info />
-        <span className="notice-body">
-          מצב הדגמה: המאמן מקריא תסריט קבוע בקול של הדפדפן, והמשוב בסוף הוא דוגמה. כדי לדבר עם מאמן AI אמיתי צריך
-          להוסיף מפתחות OpenAI ו-LiveKit.
-        </span>
+        <span className="notice-body">{DEMO_NOTICE}</span>
       </div>
 
       <main className="room-stage">
